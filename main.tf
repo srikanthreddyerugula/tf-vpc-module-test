@@ -23,7 +23,6 @@ module "vpc_test" {
     public_subnet_cidrs = var.public_subnet_cidrs # see in notes
 
     # Private Subnets
-
     private_subnet_cidrs = var.private_subnet_cidrs
 
     # database subnets
