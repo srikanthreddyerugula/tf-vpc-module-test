@@ -6,7 +6,6 @@ output "vpc_sri_id" {
 #   value = data.aws_availability_zones.available
 # }
 
-# mian.tf lo define chesi ikkda o/p check chesa ila evi ayina chudachu
 
 
 output "public_subnet_ids" {

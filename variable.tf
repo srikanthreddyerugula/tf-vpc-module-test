@@ -1,7 +1,6 @@
 variable "vpc_test_cidr" {
     default = "10.0.0.0/16"
 }
-# defalut ivvakapothe emi anedhi chudali run chesi
 
 variable "project_test_name" {
     default = "roboshop"
@@ -19,12 +18,10 @@ variable "vpc_test_tags" {
     }
 }
 
-# ikkada variales y ante user ki chanace ivvali replce chesukovadaniki,
-
 # SUBNETS
 
 variable "public_subnet_cidrs" {
-    default= ["10.0.1.0/24","10.0.2.0/24"] # see in notes
+    default= ["10.0.1.0/24","10.0.2.0/24"]
 }
 
 variable "private_subnet_cidrs" {
@@ -34,10 +31,8 @@ variable "private_subnet_cidrs" {
 variable "database_subnet_cidrs" {
     default= ["10.0.21.0/24","10.0.22.0/24"] 
 }
-# so here ip adress must unique ga vundali same ip lu use cheyakudadhu chste error vastundhi
-
 
 # variable "is_peering_required" {
-#     type = bool # peer.tf lo conditon ichhan so dhaniki access 
+#     type = bool
 #     default = true 
 # }
