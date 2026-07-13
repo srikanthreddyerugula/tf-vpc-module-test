@@ -1,8 +1,8 @@
 
 module "vpc_test" {
-  #source = "../terraform-AWS-VPC-module" #for practice 
+   #source = "../tf-vpc-module" for practice 
 
-  source = "git::https://github.com/SrikanthErugula/terraform-AWS-VPC-module.git?ref=main"
+  source = "git::https://github.com/srikanthreddyerugula/tf-vpc-module.git"
 
 
    # VPC
